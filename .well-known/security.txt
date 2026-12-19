@@ -1,0 +1,16 @@
+# Copyright (C) The libssh2 project and its contributors.
+# SPDX-License-Identifier: BSD-3-Clause
+
+Contact: https://github.com/libssh2/libssh2/security
+
+Policy: https://github.com/libssh2/libssh2/blob/master/docs/SECURITY.md
+
+Preferred-Languages: en
+
+Acknowledgments: https://github.com/libssh2/www/blob/master/security.t
+
+Expires: 2027-03-18T00:00:00Z
+
+Canonical: https://libssh2.org/.well-known/security.txt
+
+Bug-Bounty: False
